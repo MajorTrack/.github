@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MajorTrack/.github/main/static/logo/majortrack_logo.svg" alt="MajorTrack illustration" width="400">
+<img src="https://raw.githubusercontent.com/MajorTrack/.github/main/static/logo/majortrack_logo.svg" alt="MajorTrack illustration" width="200">
 
 <p>
-  <a href="https://pscicomp.courses.t4d.ch/slides/index.html">
-    <img src="https://img.shields.io/badge/Course-Slides-green.svg" alt="online handout">
-  </a>
-  <a href="https://pscicomp.courses.t4d.ch/index.html">
-    <img src="https://img.shields.io/badge/Course-Handout-purple.svg" alt="online handout">
-  </a>
 
 </p>
 <h1>MajorTrack</h1>
